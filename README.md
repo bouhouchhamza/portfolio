@@ -158,5 +158,3 @@ This project is open source and available under the [MIT License](LICENSE).
 Feel free to use this as a template for your own portfolio. If you find any issues or have suggestions for improvements, please open an issue or submit a pull request.
 
 ---
-
-**Created with ❤️ for Hamza Bouhouch**
